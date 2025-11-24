@@ -1,0 +1,4 @@
+﻿  systemtools.cpp
+     Criando biblioteca C:\Users\lorenna.silva\source\repos\systemtools\x64\Debug\systemtools.lib e objeto C:\Users\lorenna.silva\source\repos\systemtools\x64\Debug\systemtools.exp
+MSVCRTD.lib(exe_main.obj) : error LNK2019: símbolo externo não resolvido, main, referenciado na função "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ)
+C:\Users\lorenna.silva\source\repos\systemtools\x64\Debug\systemtools.exe : fatal error LNK1120: 1 externo não resolvidos
